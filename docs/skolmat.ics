@@ -8,58 +8,57 @@ X-WR-CALDESC:Automatiskt hämtad skolmat från Skolmaten.se
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-11-23@ohel75.github.io
-DTSTAMP:20261129T141630Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Korvstroganoff serveras med ris\, / Grilloststroganoff serveras m
- ed ris
-DESCRIPTION:Hovåsskolan\\nKorvstroganoff serveras med ris\,\\nGrillostst
- roganoff serveras med ris\\nKälla: https://skolmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-11-30@ohel75.github.io
+DTSTAMP:20261130T165727Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:🌦️ 5°C Grillkorv serveras med pasta\, / Vegokorv serveras m
+ ed pasta
+DESCRIPTION:Hovåsskolan\\nGrillkorv serveras med pasta\,\\nVegokorv serv
+ eras med pasta\\nKälla: https://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-11-24@ohel75.github.io
-DTSTAMP:20261129T141630Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Ugnstekt laxsida serveras med citronmajonäs och potatis\, / Grö
- nsaksbiff serveras med citronmajnonäs och potatis
-DESCRIPTION:Hovåsskolan\\nUgnstekt laxsida serveras med citronmajonäs o
- ch potatis\,\\nGrönsaksbiff serveras med citronmajnonäs och potatis\\n
- Källa: https://skolmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-01@ohel75.github.io
+DTSTAMP:20261130T165727Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:🌧️ 6°C Västerbottenostgratinerad fisk serveras med potatis
+ mos\, / Grönsaksbiff serveras med potatismos
+DESCRIPTION:Hovåsskolan\\nVästerbottenostgratinerad fisk serveras med p
+ otatismos\,\\nGrönsaksbiff serveras med potatismos\\nKälla: https://sk
+ olmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-11-25@ohel75.github.io
-DTSTAMP:20261129T141630Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Mac and cheese
-DESCRIPTION:Hovåsskolan\\nMac and cheese\\nKälla: https://skolmaten.se/
- hovasskolan
+UID:hovasskolan-lunch-2026-12-02@ohel75.github.io
+DTSTAMP:20261130T165727Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:🌧️ 8°C Tikka masala (sojastrimlor) serveras med ris
+DESCRIPTION:Hovåsskolan\\nTikka masala (sojastrimlor) serveras med ris\\
+ nKälla: https://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-11-26@ohel75.github.io
-DTSTAMP:20261129T141630Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Cowboysoppa (ärtfärs) serveras med mjukt bröd
-DESCRIPTION:Hovåsskolan\\nCowboysoppa (ärtfärs) serveras med mjukt br
- öd\\nKälla: https://skolmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-03@ohel75.github.io
+DTSTAMP:20261130T165727Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:🌤️ 8°C Spenatsoppa serveras med ägg och mjukt bröd
+DESCRIPTION:Hovåsskolan\\nSpenatsoppa serveras med ägg och mjukt bröd\
+ \nKälla: https://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-11-27@ohel75.github.io
-DTSTAMP:20261129T141630Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Kycklingköttbullar med tomatsås serveras med pasta\, / Vegobull
- ar med tomatsås serveras med pasta
-DESCRIPTION:Hovåsskolan\\nKycklingköttbullar med tomatsås serveras med
-  pasta\,\\nVegobullar med tomatsås serveras med pasta\\nKälla: https:/
- /skolmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-04@ohel75.github.io
+DTSTAMP:20261130T165727Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:🌫️ 7°C Köttfärssås med spagetti\, / Ärtfärssås med sp
+ agetti
+DESCRIPTION:Hovåsskolan\\nKöttfärssås med spagetti\,\\nÄrtfärssås 
+ med spagetti\\nKälla: https://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
