@@ -8,55 +8,58 @@ X-WR-CALDESC:Automatiskt hämtad skolmat från Skolmaten.se
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-11-30@ohel75.github.io
-DTSTAMP:20261206T142645Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Grillkorv serveras med pasta\, / Vegokorv serveras med pasta
-DESCRIPTION:Hovåsskolan\\nGrillkorv serveras med pasta\,\\nVegokorv serv
- eras med pasta\\nKälla: https://skolmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-07@ohel75.github.io
+DTSTAMP:20261207T170207Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:☁️ 7°C Texmexkryddad rotfruktslasagnette med ärtfärs
+DESCRIPTION:Hovåsskolan\\nTexmexkryddad rotfruktslasagnette med ärtfär
+ s\\nKälla: https://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-01@ohel75.github.io
-DTSTAMP:20261206T142645Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Västerbottenostgratinerad fisk serveras med potatismos\, / Grön
- saksbiff serveras med potatismos
-DESCRIPTION:Hovåsskolan\\nVästerbottenostgratinerad fisk serveras med p
- otatismos\,\\nGrönsaksbiff serveras med potatismos\\nKälla: https://sk
- olmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-08@ohel75.github.io
+DTSTAMP:20261207T170207Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:🌤️ 6°C Kycklingpytt med dragonkräm\, / Grönsakspytt med d
+ ragonkräm
+DESCRIPTION:Hovåsskolan\\nKycklingpytt med dragonkräm\,\\nGrönsakspytt
+  med dragonkräm\\nKälla: https://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-02@ohel75.github.io
-DTSTAMP:20261206T142645Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Tikka masala (sojastrimlor) serveras med ris
-DESCRIPTION:Hovåsskolan\\nTikka masala (sojastrimlor) serveras med ris\\
- nKälla: https://skolmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-09@ohel75.github.io
+DTSTAMP:20261207T170207Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:🌦️ 3°C Gulaschsoppa serveras med mjukt bröd\, / Gulaschsop
+ pa (ärtfärs) serveras med mjukt bröd
+DESCRIPTION:Hovåsskolan\\nGulaschsoppa serveras med mjukt bröd\,\\nGula
+ schsoppa (ärtfärs) serveras med mjukt bröd\\nKälla: https://skolmate
+ n.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-03@ohel75.github.io
-DTSTAMP:20261206T142645Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Spenatsoppa serveras med ägg och mjukt bröd
-DESCRIPTION:Hovåsskolan\\nSpenatsoppa serveras med ägg och mjukt bröd\
- \nKälla: https://skolmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-10@ohel75.github.io
+DTSTAMP:20261207T170207Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🌦️ 5°C Hel Laxsida serveras med kokt potatis och kall sås\
+ , / Örtbakad Qournfilè serveras med kokt potatis
+DESCRIPTION:Hovåsskolan\\nHel Laxsida serveras med kokt potatis och kall
+  sås\,\\nÖrtbakad Qournfilè serveras med kokt potatis\\nKälla: https
+ ://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-04@ohel75.github.io
-DTSTAMP:20261206T142645Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Köttfärssås med spagetti\, / Ärtfärssås med spagetti
-DESCRIPTION:Hovåsskolan\\nKöttfärssås med spagetti\,\\nÄrtfärssås 
- med spagetti\\nKälla: https://skolmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-11@ohel75.github.io
+DTSTAMP:20261207T170207Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:☁️ 0°C Vi firar Lucia\, / Risgrynsgröt med kanel
+DESCRIPTION:Hovåsskolan\\nVi firar Lucia\,\\nRisgrynsgröt med kanel\\nK
+ älla: https://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
