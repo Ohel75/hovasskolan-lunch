@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
 UID:hovasskolan-lunch-2026-12-07@ohel75.github.io
-DTSTAMP:20261208T164501Z
+DTSTAMP:20261209T185859Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Texmexkryddad rotfruktslasagnette med ärtfärs
@@ -19,18 +19,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hovasskolan-lunch-2026-12-08@ohel75.github.io
-DTSTAMP:20261208T164501Z
+DTSTAMP:20261209T185859Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:🌤️ 6°C Kycklingpytt med dragonkräm\, / Grönsakspytt med d
- ragonkräm
+SUMMARY:Kycklingpytt med dragonkräm\, / Grönsakspytt med dragonkräm
 DESCRIPTION:Hovåsskolan\\nKycklingpytt med dragonkräm\,\\nGrönsakspytt
   med dragonkräm\\nKälla: https://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hovasskolan-lunch-2026-12-09@ohel75.github.io
-DTSTAMP:20261208T164501Z
+DTSTAMP:20261209T185859Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🌦️ 4°C Gulaschsoppa serveras med mjukt bröd\, / Gulaschsop
@@ -42,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hovasskolan-lunch-2026-12-10@ohel75.github.io
-DTSTAMP:20261208T164501Z
+DTSTAMP:20261209T185859Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🌦️ 6°C Hel Laxsida serveras med kokt potatis och kall sås\
@@ -54,10 +53,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hovasskolan-lunch-2026-12-11@ohel75.github.io
-DTSTAMP:20261208T164501Z
+DTSTAMP:20261209T185859Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:☁️ 2°C Vi firar Lucia\, / Risgrynsgröt med kanel
+SUMMARY:☁️ 1°C Vi firar Lucia\, / Risgrynsgröt med kanel
 DESCRIPTION:Hovåsskolan\\nVi firar Lucia\,\\nRisgrynsgröt med kanel\\nK
  älla: https://skolmaten.se/hovasskolan
 TRANSP:TRANSPARENT
