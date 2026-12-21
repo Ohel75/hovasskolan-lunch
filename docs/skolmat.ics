@@ -8,57 +8,33 @@ X-WR-CALDESC:Automatiskt hämtad skolmat från Skolmaten.se
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-14@ohel75.github.io
-DTSTAMP:20261220T161011Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Tomatsås smaksatt med basilika och vitlök serveras med pasta\, 
- rostade frön och granpadano
-DESCRIPTION:Hovåsskolan\\nTomatsås smaksatt med basilika och vitlök se
- rveras med pasta\, rostade frön och granpadano\\nKälla: https://skolma
- ten.se/hovasskolan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-15@ohel75.github.io
-DTSTAMP:20261220T161011Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Sprödbakad fisk serveras med potatis och kallsås\, / Grönsaksb
- iff serveras med kokt potatis och kallsås
-DESCRIPTION:Hovåsskolan\\nSprödbakad fisk serveras med potatis och kall
- sås\,\\nGrönsaksbiff serveras med kokt potatis och kallsås\\nKälla: 
- https://skolmaten.se/hovasskolan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-16@ohel75.github.io
-DTSTAMP:20261220T161011Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Julbord
-DESCRIPTION:Hovåsskolan\\nJulbord\\nKälla: https://skolmaten.se/hovassk
+UID:hovasskolan-lunch-2026-12-21@ohel75.github.io
+DTSTAMP:20261221T130019Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🌦️ 5°C Fritids
+DESCRIPTION:Hovåsskolan\\nFritids\\nKälla: https://skolmaten.se/hovassk
  olan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-17@ohel75.github.io
-DTSTAMP:20261220T161011Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Minestronesoppa serveras med mjukt bröd
-DESCRIPTION:Hovåsskolan\\nMinestronesoppa serveras med mjukt bröd\\nKä
- lla: https://skolmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-22@ohel75.github.io
+DTSTAMP:20261221T130019Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🌦️ 4°C Fritids
+DESCRIPTION:Hovåsskolan\\nFritids\\nKälla: https://skolmaten.se/hovassk
+ olan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-18@ohel75.github.io
-DTSTAMP:20261220T161011Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Kökets klimatsmarta val
-DESCRIPTION:Hovåsskolan\\nKökets klimatsmarta val\\nKälla: https://sko
- lmaten.se/hovasskolan
+UID:hovasskolan-lunch-2026-12-23@ohel75.github.io
+DTSTAMP:20261221T130019Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🌧️ 6°C Fritids
+DESCRIPTION:Hovåsskolan\\nFritids\\nKälla: https://skolmaten.se/hovassk
+ olan
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
