@@ -8,33 +8,13 @@ X-WR-CALDESC:Automatiskt hämtad skolmat från Skolmaten.se
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-28@ohel75.github.io
-DTSTAMP:20261231T130848Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Fritids
-DESCRIPTION:Hovåsskolan\\nFritids\\nKälla: https://skolmaten.se/hovassk
- olan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-29@ohel75.github.io
-DTSTAMP:20261231T130848Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Fritids
-DESCRIPTION:Hovåsskolan\\nFritids\\nKälla: https://skolmaten.se/hovassk
- olan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hovasskolan-lunch-2026-12-30@ohel75.github.io
-DTSTAMP:20261231T130848Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Fritids
-DESCRIPTION:Hovåsskolan\\nFritids\\nKälla: https://skolmaten.se/hovassk
- olan
+UID:hovasskolan-lunch-2027-01-01@ohel75.github.io
+DTSTAMP:20270101T134134Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🌦️ 4°C Ingen meny tillgänglig
+DESCRIPTION:Hovåsskolan\\nIngen meny tillgänglig\\nKälla: https://skol
+ maten.se/hovasskolan
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
